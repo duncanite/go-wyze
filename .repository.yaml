@@ -1,0 +1,9 @@
+description: "Design research for a Go module for Wyze cameras and the Wyze garage door controller: what the devices offer and the ways into them. Nothing is built yet."
+topics:
+  - camera
+  - garage-door
+  - go
+  - golang
+  - home-automation
+  - smart-home
+  - wyze
